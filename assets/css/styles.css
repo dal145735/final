@@ -11,6 +11,13 @@ body.error{
 	font-color: white;
 }
 
+body.virus{
+    background-color: rgb(255, 255, 255);
+	font-family: 'Average Sans', Arial, sans-serif;
+	font-color: black;
+}
+
+
 
 h1 {
     font-family: 'Average Sans', Arial, sans-serif;
@@ -19,6 +26,9 @@ h1 {
 
 h2{
 	color:white;
+}
+
+h2.home{
 	border-top:4px solid rgb(0, 107, 14);
 	border-bottom:4px solid rgb(0, 107, 14);
     padding-top: 10px;
@@ -50,4 +60,18 @@ p a:hover{
 p.error{
 	color: white;
 	font-family: 'Average Sans', Arial, sans-serif;
+}
+
+h1.virus{
+	color:red;
+	text-align: center;
+	font-size:5em;
+	font-family: 'Black Ops One', cursive;
+}
+
+h2.virus{
+	color:rgb(4, 0, 255);
+	text-align: center;
+	font-size:5em;
+	font-family: 'Black Ops One', cursive;
 }
