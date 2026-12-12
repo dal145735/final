@@ -39,6 +39,21 @@ body.h2{
 	background-size: cover;
 }
 
+body.FBI{
+	background-image: url(/assets/img/FBI.png);
+}
+
+body.casino{
+	background-image: url(/assets/img/casino.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+body.ham{
+	background-image: url(/assets/img/ham.jpg);
+	background-size: cover;
+}
+
 
 h1 {
     font-family: 'Average Sans', Arial, sans-serif;
@@ -47,6 +62,18 @@ h1 {
 
 h2{
 	color:white;
+}
+
+h1 a{
+    font-family: 'Average Sans', Arial, sans-serif;
+	color: white;
+	text-decoration: none;
+}
+
+h1 a:hover{
+    font-family: 'Average Sans', Arial, sans-serif;
+	color: white;
+	text-decoration: none;
 }
 
 h2.home{
@@ -130,4 +157,56 @@ h2.v2{
 a.v2{
 	color:rgb(0, 200, 255);
 	font-size:5em;
+}
+
+h1.casino{
+	color:rgb(255, 213, 0);
+	text-align: center;
+	font-size:8em;
+	font-family:Sancreek, cursive;
+}
+h2.casino a{
+	color:rgb(255, 213, 0);
+	text-align: center;
+	font-size:4em;
+	font-family: Monoton, sans-serif; 
+	text-decoration: none;
+}
+
+p.casino{
+	color:rgb(255, 213, 0);
+	text-align: center;
+	font-size:3em;
+	font-family: times new roman, sans-serif;
+	text-decoration: none;
+}
+
+div.casino{
+	transition-property: transform;
+	transition-duration: 5s;
+	display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+h1.ham{
+	color:rgb(255, 0, 200);
+	text-align: center;
+	font-size:8em;
+	font-family: comic sans ms, sans-serif;
+}
+h2.ham a{
+	color:rgb(255, 157, 235);
+	text-align: center;
+	font-size:4em;
+	text-decoration: underline;
+	text-decoration-style:wavy;
+	text-decoration-color: rgb(0, 221, 255);
+}
+p.ham{
+	color:rgb(255, 132, 0);
+	text-align: center;
+	font-size:2em;
+	font-family: times new roman, sans-serif;
 }
