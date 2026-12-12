@@ -17,6 +17,15 @@ body.virus{
 	font-color: black;
 }
 
+body.v2{
+    background-image: linear-gradient(180deg, rgb(102, 176, 255), rgb(255, 255, 255));
+	background-repeat: no-repeat;
+	background-position:center;
+	background-size: cover;
+	font-family: 'Average Sans', Arial, sans-serif;
+	font-color: black;
+	text-align: center;
+}
 
 
 h1 {
@@ -35,6 +44,9 @@ h2.home{
     padding-bottom: 10px;
 }
 
+p{
+	text-align: center;
+}
 p.home{
 	color: white;
 	font-family: 'Average Sans', Arial, sans-serif;
@@ -43,7 +55,6 @@ p.home{
 	border-bottom:1px solid rgb(0, 107, 14);
 	padding-top: 2px;
     padding-bottom: 2px;
-	text-align: center;
 }
 
 p a{
@@ -57,8 +68,24 @@ p a:hover{
 	text-decoration: underline;
 }
 
+li{
+	text-align: center;
+	font-weight: bold;
+}
+
+h1.error{
+	text-align: center;
+	font-size:25em;
+	line-height: 0px;
+}
+
+h2.error{
+	text-align: center;
+}
+
 p.error{
 	color: white;
+	text-align: center;
 	font-family: 'Average Sans', Arial, sans-serif;
 }
 
@@ -74,4 +101,21 @@ h2.virus{
 	text-align: center;
 	font-size:5em;
 	font-family: 'Black Ops One', cursive;
+}
+
+h1.v2{
+	color:rgb(0, 78, 147);
+	text-align: center;
+	font-size:5em;
+}
+
+h2.v2{
+	color:rgb(0, 0, 0);
+	text-align: center;
+	font-size:2em;
+}
+
+a.v2{
+	color:rgb(0, 200, 255);
+	font-size:5em;
 }
