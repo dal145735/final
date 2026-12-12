@@ -8,13 +8,13 @@ body.home{
 body.error{
     background-color: rgb(197, 0, 0);
 	font-family: 'Average Sans', Arial, sans-serif;
-	font-color: white;
+	color: white;
 }
 
 body.virus{
     background-color: rgb(255, 255, 255);
 	font-family: 'Average Sans', Arial, sans-serif;
-	font-color: black;
+	color: black;
 }
 
 body.v2{
@@ -23,8 +23,20 @@ body.v2{
 	background-position:center;
 	background-size: cover;
 	font-family: 'Average Sans', Arial, sans-serif;
-	font-color: black;
+	color: black;
 	text-align: center;
+}
+
+body.hide{
+	background-image: url(/assets/img/hide.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+body.h2{
+	background-image: url(/assets/img/hide2.png);
+	background-repeat: no-repeat;
+	background-size: cover;
 }
 
 
